@@ -7,7 +7,7 @@ Explore the N-Queens problem visually: input board size, see queens placed, and 
 The N-Queens Problem Solver is a web-based application designed to visualize solutions to the classic N-Queens problem. This problem involves placing N queens on an N×N chessboard such that no two queens threaten each other. The application allows users to input the size of the chessboard (N) and dynamically displays the placement of queens as they are calculated using a backtracking algorithm.
 ## Authors
 
-- [@Harshit2047](https://www.github.com/Harshit2047)
+-Ompal48(https://ompal48.github.io/n-queen-visualizer/)
 
 
 ## Features
@@ -24,7 +24,7 @@ The N-Queens Problem Solver is a web-based application designed to visualize sol
 - **Performance Optimization:** Ensures smooth execution with asynchronous updates and optimized algorithmic performance.
 ## 🚀 About Me
 
-I'm Harshit Koshta, a student passionate about technology and currently pursuing a Bachelor's degree in Cloud Computing with a focus on Computer Science Engineering at Lovely Professional University. I've developed the N-Queens Problem Solver project to explore algorithmic problem-solving and enhance my skills in web development.
+I'm Om Pal, a student passionate about technology and currently pursuing a Bachelor's degree in Cloud Computing with a focus on Computer Science Engineering at Lovely Professional University. I've developed the N-Queens Problem Solver project to explore algorithmic problem-solving and enhance my skills in web development.
 
 Designed to visualize solutions to the classic N-Queens problem, our project dynamically places queens on an N×N chessboard, highlighting their positions and conflicts in real-time. It's an educational tool that demonstrates the power of backtracking algorithms in a visual and interactive way.
 
@@ -56,4 +56,4 @@ Feel free to reach out, connect, and provide feedback on the N-Queens Problem So
 
 This project is licensed under the MIT License. You are free to use, modify, and distribute the code for any purpose, including commercial purposes, without restrictions.
 
-For any questions or support, please contact koshtaharshit2332002@gmail.com
+For any questions or support, please contact ompaljd@gmail.com
